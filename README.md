@@ -7,7 +7,7 @@
 | **Input Voltage** | 120 VAC (via off-board step-down transformer & fuse) |
 | **Output Voltage** | 24 VDC |
 | **Regulation Topology** | Full-bridge rectifier, 18V Zener reference & op-amp feedback |
-| **PCB Layer Count** | 2-layer (F.Cu & B.Cu) (single-sided routing on F.Cu) |
+| **PCB Layers** | F.Cu (trace routing) & B.Cu (dedicated ground plane) |
 | **EDA Tool** | KiCad 10.0.6 |
 
 ## Schematic
